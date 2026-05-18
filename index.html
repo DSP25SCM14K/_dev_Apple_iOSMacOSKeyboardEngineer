@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dev Kumar | Native Input Systems Engineering</title>
+  <meta name="description" content="Dev Kumar builds native iOS and macOS input, lifecycle, framework, telemetry, and performance-sensitive application systems.">
+  <meta name="theme-color" content="#05070b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="input-field" aria-hidden="true"></canvas>
+  <div class="shell">
+    <header class="topbar" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Dev Kumar home">
+        <span class="brand-mark">DK</span>
+        <span>
+          <strong>Dev Kumar</strong>
+          <small>Native Input Systems</small>
+        </span>
+      </a>
+      <nav>
+        <a href="#experience">Experience</a>
+        <a href="#system">System</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-grid" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Swift, Objective-C, UIKit, AppKit, input latency, and framework quality</p>
+          <h1 id="hero-title">Keyboard and text input experiences that feel instant, predictable, and carefully engineered.</h1>
+          <p class="hero-lede">I build native iOS and macOS systems where every key press, focus transition, lifecycle edge case, API response, and telemetry signal contributes to a smoother product experience.</p>
+          <div class="signal-line" aria-live="polite">
+            <span class="signal-dot"></span>
+            <span id="dynamic-signal">60fps input interactions tuned with Instruments traces</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button primary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button ghost" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <img src="assets/input-systems-hero.png" alt="Dark abstract native input system with keyboard geometry, device silhouettes, focus rings, and event streams">
+          <div class="hero-stack" aria-label="Core platform strengths">
+            <span>Swift</span>
+            <span>Objective-C</span>
+            <span>UIKit</span>
+            <span>AppKit</span>
+            <span>XCTest</span>
+            <span>Instruments</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics reveal" aria-label="Career impact metrics">
+        <article>
+          <strong data-count="8">0</strong>
+          <span>years across native apps, systems, and backend platforms</span>
+        </article>
+        <article>
+          <strong data-count="60">0</strong>
+          <span>fps interaction targets for performance-sensitive UI</span>
+        </article>
+        <article>
+          <strong data-count="70">0</strong>
+          <span>percent crash-rate reduction through traces and lifecycle fixes</span>
+        </article>
+        <article>
+          <strong data-count="500">0</strong>
+          <span>K+ student sessions supported by mobile workflows</span>
+        </article>
+      </section>
+
+      <section class="craft section-grid reveal" aria-labelledby="craft-title">
+        <div>
+          <p class="eyebrow">The work surface I care about</p>
+          <h2 id="craft-title">Small interactions deserve systems-level attention.</h2>
+        </div>
+        <div class="craft-copy">
+          <p>Text input looks simple only when the engineering underneath is disciplined. I like the demanding layer where user intent, layout constraints, focus state, localization, network reliability, and runtime performance all meet inside milliseconds.</p>
+          <p>That is where I spend the extra time: API contracts that are hard to misuse, telemetry that explains behavior, Instruments traces that lead to evidence, and UI flows that stay calm under degraded networks.</p>
+        </div>
+      </section>
+
+      <section id="experience" class="section reveal" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2 id="experience-title">Native app, framework, and systems delivery</h2>
+        </div>
+        <div class="timeline">
+          <article class="experience-item">
+            <div class="experience-meta">
+              <span>Mar 2025 - Present</span>
+              <strong>Sprouts AI</strong>
+              <small>Software Engineer, iOS / macOS / Backend</small>
+            </div>
+            <ul>
+              <li>Built native iOS (Swift) and macOS clients for an AI hiring product - REST API integration with Python (FastAPI) backends, asynchronous networking, push notification flows, and authentication/session handling powering 1K+ daily user sessions across iOS 17 and 18.</li>
+              <li>Shipped dynamic input validation, real-time form interactions, autocomplete/search behaviors, and localization-aware content in performance-sensitive UI - tuned low-latency event handling for smooth 60fps interaction even under degraded networks.</li>
+              <li>Owned application lifecycle management, caching strategies, API orchestration, background tasks, and telemetry/logging - Xcode Instruments and LLDB traces cut mobile crash rate 70%.</li>
+              <li>Read, contributed to, and debugged Swift and Objective-C codebases; integrated 3rd-party SDKs and frameworks; designed public Swift APIs with explicit contracts and invariants consumed by 5+ internal app teams.</li>
+            </ul>
+          </article>
+
+          <article class="experience-item">
+            <div class="experience-meta">
+              <span>Aug 2023 - Mar 2025</span>
+              <strong>Resilience Inc</strong>
+              <small>Software Engineer, iOS / Mobile / Backend</small>
+            </div>
+            <ul>
+              <li>Shipped the Selena social-emotional learning app with native iOS (Swift, Objective-C) bridges, UIKit-style component hierarchies, and event-driven application flows - input handling and state synchronization across 5+ classroom screens for 500K+ student sessions.</li>
+              <li>Built real-time form interactions, autocomplete/search, dynamic input validation, and localization-aware content in production - instrumented telemetry, tuned memory/CPU, and held API reliability across varying networks.</li>
+              <li>Designed scalable Node.js and Python (FastAPI) backend APIs ensuring reliable communication between iOS clients and distributed cloud services - event-driven async processing, caching, and stable API contracts consumed by downstream iOS teams.</li>
+            </ul>
+          </article>
+
+          <article class="experience-item">
+            <div class="experience-meta">
+              <span>Apr 2018 - Aug 2023</span>
+              <strong>Tata Steel</strong>
+              <small>Software Engineer, Mobile / Systems</small>
+            </div>
+            <ul>
+              <li>Built native mobile applications (iOS in Swift/Objective-C and Android in Java/Kotlin) for digitized Learning &amp; Development at Tata Steel - REST API integration, push notifications, auth/session, and performance-sensitive UI for 40K+ enterprise users, cutting manual training time 60%.</li>
+              <li>Engineered UIKit-style component hierarchies, event-driven app flows, lifecycle management, caching, API orchestration, and background task processing - improved API response 40% and sustained 99.99% uptime.</li>
+              <li>Led a 12-person Agile team migrating from legacy iOS/macOS patterns to modern frameworks; managed semantic versioning and deprecation paths that kept downstream adopters working - cut production incidents 50%.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="system" class="section system-section reveal" aria-labelledby="system-title">
+        <div class="section-heading">
+          <p class="eyebrow">System Diagram</p>
+          <h2 id="system-title">Input quality loop from event to evidence</h2>
+        </div>
+        <div class="diagram-layout">
+          <div class="diagram-panel" aria-label="Keyboard input architecture diagram">
+            <svg viewBox="0 0 880 520" role="img" aria-labelledby="diagram-title diagram-desc">
+              <title id="diagram-title">Native keyboard and text input engineering loop</title>
+              <desc id="diagram-desc">Input events flow through focus layout, state validation, APIs and cache, telemetry, performance traces, and framework API contracts.</desc>
+              <defs>
+                <linearGradient id="flow-gradient" x1="0%" x2="100%" y1="0%" y2="100%">
+                  <stop offset="0%" stop-color="#58e1ff"/>
+                  <stop offset="55%" stop-color="#5df2a3"/>
+                  <stop offset="100%" stop-color="#ffb24a"/>
+                </linearGradient>
+                <filter id="glow">
+                  <feGaussianBlur stdDeviation="4" result="blur"/>
+                  <feMerge>
+                    <feMergeNode in="blur"/>
+                    <feMergeNode in="SourceGraphic"/>
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <path class="flow-track" d="M110 120 C230 50, 330 50, 440 118 S650 190, 758 118"/>
+              <path class="flow-track" d="M110 260 C230 185, 330 185, 440 260 S650 335, 758 260"/>
+              <path class="flow-track" d="M110 400 C230 470, 330 470, 440 402 S650 330, 758 402"/>
+
+              <g class="diagram-node" transform="translate(58 72)">
+                <rect width="170" height="96" rx="22"/>
+                <text x="24" y="38">Input Event</text>
+                <text x="24" y="66">touch, hardware keys</text>
+              </g>
+              <g class="diagram-node" transform="translate(354 72)">
+                <rect width="178" height="96" rx="22"/>
+                <text x="24" y="38">Focus + Layout</text>
+                <text x="24" y="66">safe areas, scenes</text>
+              </g>
+              <g class="diagram-node" transform="translate(650 72)">
+                <rect width="174" height="96" rx="22"/>
+                <text x="24" y="38">Text State</text>
+                <text x="24" y="66">validation, locale</text>
+              </g>
+
+              <g class="diagram-node" transform="translate(58 212)">
+                <rect width="170" height="96" rx="22"/>
+                <text x="24" y="38">API + Cache</text>
+                <text x="24" y="66">async, retries</text>
+              </g>
+              <g class="diagram-core" transform="translate(344 202)">
+                <rect width="198" height="116" rx="28"/>
+                <text x="30" y="48">UIKit / AppKit</text>
+                <text x="30" y="78">Framework Contract</text>
+              </g>
+              <g class="diagram-node" transform="translate(650 212)">
+                <rect width="174" height="96" rx="22"/>
+                <text x="24" y="38">Telemetry</text>
+                <text x="24" y="66">logs, signposts</text>
+              </g>
+
+              <g class="diagram-node" transform="translate(58 352)">
+                <rect width="170" height="96" rx="22"/>
+                <text x="24" y="38">Tests</text>
+                <text x="24" y="66">XCTest, XCUITest</text>
+              </g>
+              <g class="diagram-node" transform="translate(354 352)">
+                <rect width="178" height="96" rx="22"/>
+                <text x="24" y="38">Performance</text>
+                <text x="24" y="66">Instruments traces</text>
+              </g>
+              <g class="diagram-node" transform="translate(650 352)">
+                <rect width="174" height="96" rx="22"/>
+                <text x="24" y="38">Release</text>
+                <text x="24" y="66">semver, adoption</text>
+              </g>
+
+              <circle class="pulse one" cx="112" cy="120" r="7"/>
+              <circle class="pulse two" cx="440" cy="260" r="8"/>
+              <circle class="pulse three" cx="758" cy="402" r="7"/>
+            </svg>
+          </div>
+
+          <div class="system-notes">
+            <article>
+              <span>01</span>
+              <h3>Respect the event path</h3>
+              <p>Keyboard work is latency work: touches, hardware keys, layout changes, focus state, and text mutation need to move without visible hesitation.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Make contracts boring</h3>
+              <p>Public Swift APIs, SDK integration, and downstream framework adoption are easier when invariants are explicit and misuse is expensive to ship.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Debug with evidence</h3>
+              <p>Telemetry, signposts, XCTest coverage, XCUITest paths, LLDB sessions, and Instruments traces turn edge cases into repeatable fixes.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section reveal" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">Selected work with source and demos where available</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <span>iOS App</span>
+            <h3>Pitch Perfect</h3>
+            <p>Swift, UIKit, AVFoundation, and AVAudioEngine app for recording and voice modulation with clean lifecycle separation.</p>
+            <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>AI + Search</span>
+            <h3>LangChain Chat with Search</h3>
+            <p>Search-augmented conversational system that demonstrates prompt orchestration, retrieval, and external tool grounding.</p>
+            <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>Product AI</span>
+            <h3>AskMyStore</h3>
+            <p>Retail assistant experience that connects user questions to product context through a deployed application workflow.</p>
+            <div class="project-links">
+              <a href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <span>Finance UI</span>
+            <h3>TradeSentinel</h3>
+            <p>Trading analytics interface with real-time monitoring patterns, decision support, and production deployment.</p>
+            <div class="project-links">
+              <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <span>Data Pipeline</span>
+            <h3>Real-time Stock Market Analysis Pipeline</h3>
+            <p>Streaming analysis pipeline built around market data ingestion, transformation, and fast downstream signal delivery.</p>
+            <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>Market Data</span>
+            <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+            <p>Low-level feed handler for multicast market data, packet decoding, and order book-oriented processing.</p>
+            <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>Systems</span>
+            <h3>EXPOS</h3>
+            <p>Experimental operating system work covering process, memory, and systems programming concepts.</p>
+            <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>Kernel</span>
+            <h3>Character Device Driver</h3>
+            <p>C/Linux device driver work that shows comfort with low-level debugging, kernel interfaces, and runtime behavior.</p>
+            <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>Hardware</span>
+            <h3>16-Bit RISC Processor</h3>
+            <p>Processor design project covering instruction execution, hardware reasoning, and architecture-level tradeoffs.</p>
+            <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>App</span>
+            <h3>STRANGERS</h3>
+            <p>Application build with product-facing workflows, repository structure, and end-to-end implementation practice.</p>
+            <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source</a>
+          </article>
+          <article class="project-card">
+            <span>IEEE</span>
+            <h3>Movie Recommendation Systems Study</h3>
+            <p>Published comparative study of collaborative and content-based recommendation methods with source and certificate links.</p>
+            <div class="project-links">
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+              <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section reveal" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Focused on native software that disappears into the interaction.</h2>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:devkumar.dklv@gmail.com">devkumar.dklv@gmail.com</a>
+          <a href="tel:+13125328223">+1-312-532-8223</a>
+          <a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">github.com/devthedevil</a>
+          <a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">leetcode.com/u/dev_kumar_dklv</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
